@@ -1,0 +1,14 @@
+# para entornos virtuales y caché de python 
+.venv/
+venv/
+__pycache__/
+*.pyc  
+
+#variables de entorno y contraseñas
+.env
+
+#temporales
+
+.vscode/
+.DS_Store
+Thumbs.db 
