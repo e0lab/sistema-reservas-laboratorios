@@ -36,7 +36,7 @@ CREATE TABLE laboratorios (
 CREATE TABLE equipos(
     id INT UNSIGNED NOT NULL AUTO_INCREMENT,
     codigo_patrimonial VARCHAR(30) NOT NULL,
-    nombre VARCHAR(20) NOT NULL,
+    nombre VARCHAR(120) NOT NULL,
     categoria ENUM('computo', 'electronica', 'audiovisual', 'redes', 'otro') NOT NULL,
     estado ENUM('disponible', 'prestado', 'mantenimiento', 'baja')NOT NULL DEFAULT 'disponible',
     laboratorio_id INT UNSIGNED NOT NULL,
